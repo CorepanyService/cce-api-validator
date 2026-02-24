@@ -1,0 +1,19 @@
+{
+  "name": "cce-api-validator",
+  "version": "1.0.0",
+  "description": "CCE API Validator - Royal Caribbean packages API health checker",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "validate": "node index.js --all",
+    "watch": "node index.js --watch"
+  },
+  "keywords": ["api", "validator", "royal-caribbean", "sunorama", "cce"],
+  "author": "Core Service <service@corepany.com>",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  }
+}
